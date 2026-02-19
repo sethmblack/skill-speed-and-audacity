@@ -3,8 +3,9 @@ name: speed-and-audacity
 description: Use speed as a strategic weapon—move faster than opponents believe possible to create advantages that careful planning cannot achieve.
 license: MIT
 metadata:
-  version: 1.0.1
   author: sethmblack
+  version: 1.0.5031
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - compression
 - speed-and-audacity
